@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AshShiddqi</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body class="bg-dark text-slate-200 overflow-x-hidden">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 glass-effect transition-all duration-300">
+        <div class="container mx-auto px-4 sm:px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-xl sm:text-2xl font-bold flex items-center">
+                    <span class="gradient-text">Ash</span>
+                    <span class="text-white">Shiddqi</span>
+                </div>
+                <div class="hidden md:flex space-x-6 items-center">
+                    <a href="#home" class="nav-link text-slate-300 hover:text-white transition-colors duration-300">
+                        <i class="fas fa-home mr-2"></i>Home
+                    </a>
+                    <a href="#about" class="nav-link text-slate-300 hover:text-white transition-colors duration-300">
+                        <i class="fas fa-user mr-2"></i>About
+                    </a>
+                    <a href="#skills" class="nav-link text-slate-300 hover:text-white transition-colors duration-300">
+                        <i class="fas fa-code mr-2"></i>Skills
+                    </a>
+                    <a href="#projects" class="nav-link text-slate-300 hover:text-white transition-colors duration-300">
+                        <i class="fas fa-project-diagram mr-2"></i>Projects
+                    </a>
+                </div>
+                <button id="mobile-menu" class="md:hidden text-accent text-2xl hover:scale-110 transition-transform">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-nav" class="md:hidden hidden glass-effect">
+                <div class="px-4 sm:px-6 py-4 space-y-4">
+                    <a href="#home"
+                        class="block text-slate-300 hover:text-accent transition-colors duration-300 flex items-center">
+                        <i class="fas fa-home mr-3 w-5 text-center"></i>Home
+                    </a>
+                    <a href="#about"
+                        class="block text-slate-300 hover:text-accent transition-colors duration-300 flex items-center">
+                        <i class="fas fa-user mr-3 w-5 text-center"></i>About
+                    </a>
+                    <a href="#skills"
+                        class="block text-slate-300 hover:text-accent transition-colors duration-300 flex items-center">
+                        <i class="fas fa-code mr-3 w-5 text-center"></i>Skills
+                    </a>
+                    <a href="#projects"
+                        class="block text-slate-300 hover:text-accent transition-colors duration-300 flex items-center">
+                        <i class="fas fa-project-diagram mr-3 w-5 text-center"></i>Projects
+                    </a>
+                    <a href="#contact"
+                        class="block text-slate-300 hover:text-accent transition-colors duration-300 flex items-center">
+                        <i class="fas fa-envelope mr-3 w-5 text-center"></i>Contact
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16 sm:pt-20">
+        <div class="absolute inset-0 gradient-bg"></div>
+        <div class="absolute inset-0 opacity-30">
+            <div
+                class="absolute top-20 left-10 sm:left-20 w-48 sm:w-72 h-48 sm:h-72 bg-accent rounded-full mix-blend-multiply filter blur-xl animate-pulse-slow">
+            </div>
+            <div
+                class="absolute top-40 right-10 sm:right-20 w-48 sm:w-72 h-48 sm:h-72 bg-accent2 rounded-full mix-blend-multiply filter blur-xl animate-pulse-slow animation-delay-2000">
+            </div>
+            <div
+                class="absolute bottom-20 left-1/2 w-48 sm:w-72 h-48 sm:h-72 bg-cyan-400 rounded-full mix-blend-multiply filter blur-xl animate-pulse-slow animation-delay-4000">
+            </div>
+        </div>
+        <div class="particles">
+            <div
+                class="absolute top-1/4 left-1/4 w-3 sm:w-4 h-3 sm:h-4 bg-accent rounded-full animate-float animation-delay-0">
+            </div>
+            <div
+                class="absolute top-1/3 right-1/4 w-2 sm:w-3 h-2 sm:h-3 bg-accent2 rounded-full animate-float animation-delay-1000">
+            </div>
+            <div
+                class="absolute bottom-1/4 left-1/3 w-4 sm:w-5 h-4 sm:h-5 bg-white rounded-full animate-float animation-delay-2000">
+            </div>
+            <div
+                class="absolute bottom-1/3 right-1/3 w-2 sm:w-2 h-2 bg-accent rounded-full animate-float animation-delay-3000">
+            </div>
+        </div>
+        <div class="container mx-auto px-4 sm:px-6 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
+                <div class="space-y-6 sm:space-y-8" data-aos="fade-right">
+                    <div class="space-y-4">
+                        <p class="text-accent text-base sm:text-lg font-medium flex items-center">
+                            <span class="w-8 h-8 rounded-full bg-accent/20 flex items-center justify-center mr-3">
+                                <i class="fas fa-hand-paper text-sm"></i>
+                            </span>
+                            Hello, I'm
+                        </p>
+                        <h1 class="text-4xl sm:text-5xl lg:text-7xl font-bold leading-tight">
+                            <span class="text-white">Ash</span>
+                            <span class="gradient-text">Shiddqi</span>
+                        </h1>
+                        <div class="text-lg sm:text-xl lg:text-2xl text-slate-300">
+                            <span id="typed"></span>
+                            <span class="cursor">|</span>
+                        </div>
+                        <p class="text-sm sm:text-base text-slate-400 max-w-md sm:max-w-lg">
+                            Crafting digital experiences with clean code and creative solutions.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#projects"
+                            class="group px-6 sm:px-8 py-3 sm:py-4 bg-gradient-to-r from-accent to-accent2 text-white rounded-full font-semibold hover:from-accent/90 hover:to-accent2/90 transform hover:scale-105 transition-all duration-300 shadow-lg shadow-accent/25 flex items-center">
+                            <i class="fas fa-eye mr-2"></i> View My Work
+                        </a>
+                    </div>
+                    <div class="flex items-center space-x-6 pt-4">
+                    </div>
+                </div>
+                <div class="flex justify-center lg:justify-end" data-aos="fade-left">
+                    <div class="relative">
+                        <div
+                            class="w-64 sm:w-80 h-64 sm:h-80 lg:w-96 lg:h-96 rounded-full bg-gradient-to-br from-accent via-accent2 to-purple-600 p-1 animate-float">
+                            <div
+                                class="w-full h-full rounded-full bg-dark flex items-center justify-center relative overflow-hidden">
+                                <div class="w-56 sm:w-72 h-56 sm:h-72 lg:w-88 lg:h-88 rounded-full overflow-hidden">
+                                    <img src="public/profile.jpg" alt="Profile" class="w-full h-full object-cover" />
+                                </div>
+                                <div
+                                    class="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-accent text-white px-4 py-1 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">
+                                    <i class="fas fa-code mr-1"></i> Web Developer
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="absolute -top-4 -right-4 w-6 sm:w-8 h-6 sm:h-8 bg-accent rounded-full animate-bounce-slow flex items-center justify-center">
+                            <i class="fas fa-star text-xs text-white"></i>
+                        </div>
+                        <div
+                            class="absolute -bottom-4 -left-4 w-5 sm:w-6 h-5 sm:h-6 bg-accent2 rounded-full animate-bounce-slow animation-delay-1000 flex items-center justify-center">
+                        </div>
+                        <div
+                            class="absolute top-10 -right-10 w-10 sm:w-12 h-10 sm:h-12 bg-white/10 rounded-full animate-spin-slow flex items-center justify-center border border-white/20">
+                            <i class="fab fa-html5 text-accent"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-primary relative">
+        <div class="absolute top-0 left-0 w-full h-16 bg-gradient-to-b from-dark to-transparent z-10"></div>
+        <div class="container mx-auto px-6 relative z-20">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-6">
+                    <span class="section-title">About Me</span>
+                </h2>
+                <p class="text-lg text-slate-400 max-w-2xl mx-auto mb-12">
+                    Get to know me better and what drives my passion for technology
+                </p>
+
+                <div class="glass-effect p-8 lg:p-12 rounded-3xl card-hover">
+                    <div class="flex flex-col lg:flex-row items-center gap-8">
+                        <div class="w-48 h-48 rounded-full overflow-hidden border-4 border-accent/30 flex-shrink-0">
+                            <img src="public/p2.jpg" alt="Profile" class="w-full h-full object-cover" />
+                        </div>
+                        <div class="text-left">
+                            <p class="text-lg lg:text-xl text-slate-300 leading-relaxed mb-6">
+                                I am an Information Technology student with a strong interest in technology development and digital creativity. In addition to studying IT, I am also a video editor, skilled in editing photos and videos using software such as Adobe Premiere Pro to create engaging and high-quality content. By combining technical skills with creativity, I strive to produce the best possible work that delivers value.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+                                <div
+                                    class="px-4 py-2 bg-accent/10 text-accent rounded-full text-sm font-medium flex items-center">
+                                    <i class="fas fa-map-marker-alt mr-2"></i> Bengkulu, Indonesia
+                                </div>
+                                <div
+                                    class="px-4 py-2 bg-accent2/10 text-accent2 rounded-full text-sm font-medium flex items-center">
+                                    <i class="fas fa-graduation-cap mr-2"></i> IT Student
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 sm:py-20 bg-secondary relative">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12 sm:mb-16" data-aos="fade-up">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+                    <span class="section-title">My Skills</span>
+                </h2>
+                <p class="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto">
+                    Here are the technologies and tools I work with to create amazing digital experiences
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
+                <div class="glass-effect p-6 sm:p-8 rounded-3xl card-hover" data-aos="zoom-in-up">
+                    <div
+                        class="flex items-center justify-center w-12 sm:w-16 h-12 sm:h-16 bg-accent/10 rounded-full mb-6 mx-auto">
+                        <i class="fas fa-laptop-code text-xl sm:text-2xl text-accent"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-center mb-6 text-white">Frontend Development</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-orange-100/10 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-html5 text-orange-500 text-2xl sm:text-3xl"></i>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">HTML5</p>
+                        </div>
+                        <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-blue-100/10 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-css3-alt text-blue-500 text-2xl sm:text-3xl"></i>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">CSS3</p>
+                        </div>
+                        <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-yellow-100/10 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-js-square text-yellow-400 text-2xl sm:text-3xl"></i>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">JavaScript</p>
+                        </div>
+                        <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-cyan-100/10 rounded-lg flex items-center justify-center">
+                                <img src="public/icons/tailwind.svg" class="w-8 sm:w-10 h-10 sm:h-14"
+                                    alt="Tailwind CSS" />
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">Tailwind</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-effect p-6 sm:p-8 rounded-3xl card-hover" data-aos="zoom-in-up" data-aos-delay="100">
+                    <div
+                        class="flex items-center justify-center w-12 sm:w-16 h-12 sm:h-16 bg-accent/10 rounded-full mb-6 mx-auto">
+                        <i class="fas fa-server text-xl sm:text-2xl text-accent"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-center mb-6 text-white">Backend & Database</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-blue-100/10 rounded-lg flex items-center justify-center">
+                                <img src="./public/icons/php.svg" class="w-8 sm:w-10 h-8 sm:h-10" alt="PHP" />
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">PHP</p>
+                        </div>
+                        <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-blue-100/10 rounded-lg flex items-center justify-center">
+                                <img src="public/icons/mysql.svg" class="w-8 sm:w-10 h-8 sm:h-10" alt="MySQL" />
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">MySQL</p>
+                        </div>
+                        <div class="text-center group col-span-2">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-red-100/10 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-laravel text-red-500 text-2xl sm:text-3xl"></i>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">Laravel</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-effect p-6 sm:p-8 rounded-3xl card-hover" data-aos="zoom-in-up" data-aos-delay="200">
+                    <div
+                        class="flex items-center justify-center w-12 sm:w-16 h-12 sm:h-16 bg-accent/10 rounded-full mb-6 mx-auto">
+                        <i class="fas fa-tools text-xl sm:text-2xl text-accent"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-center mb-6 text-white">Tools</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-gray-200/10 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-github text-gray-200 text-2xl sm:text-3xl"></i>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">GitHub</p>
+                        </div>
+                        <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-blue-100/10 rounded-lg flex items-center justify-center">
+                                <img src="public/icons/vscode.svg" class="w-8 sm:w-10 h-10 sm:h-14" alt="VSCODE" />
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">VS Code</p>
+                        </div>
+                            <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-blue-100/10 rounded-lg flex items-center justify-center">
+                                <img src="public/icons/Adobe.svg" class="w-8 sm:w-10 h-10 sm:h-14" alt="VSCODE" />
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">Adobe Premiere Pro</p>
+                         </div>
+                                                     <div class="text-center group">
+                            <div
+                                class="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-2 bg-blue-100/10 rounded-lg flex items-center justify-center">
+                                <img src="public/icons/Photoshop.svg" class="w-8 sm:w-10 h-10 sm:h-14" alt="VSCODE" />
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-400">Adobe Photoshop</p>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 sm:py-20 bg-primary">
+        <div class="container mx-auto px-4 sm:px-6">
+            <div class="text-center mb-12 sm:mb-16" data-aos="fade-up">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 text-white">
+                    <span class="section-title">My Projects</span>
+                </h2>
+                <p class="text-base sm:text-lg text-gray-400 max-w-2xl mx-auto">
+                    Here are some of my recent projects that showcase my skills and creativity
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
+                <div class="glass-effect rounded-3xl overflow-hidden card-hover group" data-aos="fade-up">
+                    <div class="relative overflow-hidden h-40 sm:h-48">
+                        <img src="public/projects/Animasi.png" alt="News Portal Screenshot"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4 sm:p-6">
+                            <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <h3 class="text-lg sm:text-xl font-bold text-white mb-2">Website Animasi</h3>
+                                <p class="text-gray-300 text-xs sm:text-sm">
+                                    A simple and responsive Animation Web with articles and admin management
+                                    via Filament.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-6">
+                        <h2 class="mb-4 font-bold">Animation Website</h2>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            
+                            <span
+                                class="px-3 py-1 bg-accent/20 text-accent rounded-full text-xs sm:text-sm">Laravel</span>
+                            <span
+                                class="px-3 py-1 bg-accent2/20 text-accent2 rounded-full text-xs sm:text-sm">MySQL</span>
+                            <span
+                                class="px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-xs sm:text-sm">PHP</span>
+                            <span
+                                class="px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs sm:text-sm">Tailwind
+                                CSS</span>
+                            <span
+                                class="px-3 py-1 bg-fuchsia-500/20 text-fuchsia-400 rounded-full text-xs sm:text-sm">Filament</span>
+                        </div>
+                        <div class="flex gap-3">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: E-Voting -->
+           <div class="glass-effect rounded-3xl overflow-hidden card-hover group" data-aos="fade-up">
+                    <div class="relative overflow-hidden h-40 sm:h-48">
+                        <img src="public/projects/School Note.jpg" alt="News Portal Screenshot"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4 sm:p-6">
+                            <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <h3 class="text-lg sm:text-xl font-bold text-white mb-2">School Note App</h3>
+                                <p class="text-gray-300 text-xs sm:text-sm">
+                                    application for recording school assignments.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-6">
+                        <h2 class="mb-4 font-bold">School Note App</h2>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            
+                            <span
+                                class="px-3 py-1 bg-accent/20 text-accent rounded-full text-xs sm:text-sm">Java</span>
+                            <span
+                                class="px-3 py-1 bg-accent2/20 text-accent2 rounded-full text-xs sm:text-sm">SQLlite</span>
+                            <span
+                                class="px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-xs sm:text-sm">Xml</span>
+                        </div>
+                        <div class="flex gap-3">
+                        </div>
+                    </div>
+                </div>
+
+            <!-- Project 3: BKK -->
+            <div class="glass-effect rounded-3xl overflow-hidden card-hover group" data-aos="fade-up">
+                    <div class="relative overflow-hidden h-40 sm:h-48">
+                        <img src="public/projects/DocConverter.png" alt="News Portal Screenshot"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4 sm:p-6">
+                            <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                <h3 class="text-lg sm:text-xl font-bold text-white mb-2">DocConverter Website</h3>
+                                <p class="text-gray-300 text-xs sm:text-sm">
+                                    A website that can convert documents according to your wishes for free.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-6">
+                        <h2 class="mb-4 font-bold">DocConverter Website</h2>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            
+                            <span
+                                class="px-3 py-1 bg-accent/20 text-accent rounded-full text-xs sm:text-sm">Html</span>
+                            <span
+                                class="px-3 py-1 bg-accent2/20 text-accent2 rounded-full text-xs sm:text-sm">Css</span>
+                            <span
+                                class="px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-xs sm:text-sm">Python</span>
+                            <span
+                                class="px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-xs sm:text-sm">JavaScript</span>
+                        </div>
+                        <div class="flex gap-3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<footer class="bg-gradient-to-r from-blue-950 to-indigo-900 text-white py-6 border-t border-gray-700">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <!-- Logo / Brand -->
+            <div class="text-center md:text-left">
+                <h2 class="text-xl font-bold">AshShiddqi</h2>
+                <p class="text-gray-300 text-sm">© 2025 AshShiddqi. All rights reserved.</p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="flex space-x-4">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/ashsyd_?igsh=MWttd3gydWc5czgyYw==" target="_blank" class="p-2 bg-gray-800 rounded-full hover:bg-pink-600 transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+                        <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9zm9.75 1.25a1 1 0 1 1 0 2 1 1 0 0 1 0-2zM12 7a5 5 0 1 1 0 10a5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6a3 3 0 0 0 0-6z"/>
+                    </svg>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/Ashshiddqi" target="_blank" class="p-2 bg-gray-800 rounded-full hover:bg-gray-700 transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-5 h-5" viewBox="0 0 24 24">
+                        <path fill-rule="evenodd" d="M12 .5C5.649.5.5 5.65.5 12c0 5.092 3.292 9.403 7.865 10.93.575.104.785-.25.785-.556 0-.273-.01-1.12-.015-2.032-3.197.695-3.872-1.54-3.872-1.54-.523-1.33-1.277-1.685-1.277-1.685-1.044-.714.079-.699.079-.699 1.155.082 1.764 1.188 1.764 1.188 1.027 1.759 2.695 1.251 3.352.957.104-.743.402-1.252.73-1.54-2.553-.29-5.238-1.277-5.238-5.684 0-1.255.453-2.28 1.192-3.083-.12-.292-.516-1.46.114-3.046 0 0 .968-.31 3.17 1.178a11.06 11.06 0 0 1 2.884-.387c.978.004 1.962.132 2.884.387 2.2-1.488 3.166-1.178 3.166-1.178.632 1.586.237 2.754.118 3.046.742.803 1.19 1.828 1.19 3.083 0 4.418-2.69 5.39-5.253 5.675.413.355.783 1.06.783 2.137 0 1.54-.014 2.782-.014 3.164 0 .31.208.666.79.554A10.996 10.996 0 0 0 23.5 12C23.5 5.65 18.351.5 12 .5Z" clip-rule="evenodd"/>
+                    </svg>
+                </a>
+
+                <!-- Discord -->
+                <a href="https://discord.com/users/ashshiddqi_" target="_blank" class="p-2 bg-gray-800 rounded-full hover:bg-indigo-600 transition duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.14 96.36" 
+                 class="w-5 h-5 fill-current">
+                <path d="M107.7,8.07A105.15,105.15,0,0,0,81.55,0a72.06,72.06,0,0,0-3.36,6.83A97.68,97.68,0,0,0,48.81,6.83,72.37,72.37,0,0,0,45.45,0,105.89,105.89,0,0,0,19.27,8.09C2.77,32.65-1.71,56.6.54,80.21a105.73,105.73,0,0,0,31.85,15.85,77.7,77.7,0,0,0,6.84-11.11,68.42,68.42,0,0,1-10.79-5.16c.9-.65,1.77-1.34,2.62-2a69.27,69.27,0,0,0,61.16,0c.85.71,1.72,1.4,2.62,2a68.68,68.68,0,0,1-10.8,5.17,77,77,0,0,0,6.84,11.1A105.63,105.63,0,0,0,126.6,80.2C129.24,53.44,121.12,29,107.7,8.07ZM42.45,65.69c-6.23,0-11.33-5.72-11.33-12.77S36.1,40.15,42.45,40.15,53.78,45.87,53.78,52.92,48.68,65.69,42.45,65.69Zm42.24,0c-6.23,0-11.33-5.72-11.33-12.77S78.46,40.15,84.69,40.15s11.33,5.72,11.33,12.77S90.92,65.69,84.69,65.69Z"/>
+                </svg>
+                </a>
+
+                <a href="https://www.tiktok.com/@jamalkoboyy" target="_blank" 
+                 class="p-2 bg-gray-800 rounded-full hover:bg-pink-500 transition duration-300">
+                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" class="w-5 h-5 fill-current">
+                 <path d="M176,0h-32v160a48,48,0,1,1-48-48h0V80a80,80,0,1,0,80,80V96a96,96,0,0,0,48,13.3V77.3a64,64,0,0,1-48-61.3Z"/>
+                 </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>   
+
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top"
+        class="fixed bottom-8 right-4 sm:right-8 w-10 sm:w-12 h-10 sm:h-12 bg-gradient-to-r from-accent to-accent2 text-white rounded-full shadow-lg hover:scale-110 transition-all duration-300 opacity-0 invisible z-40 flex items-center justify-center">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
